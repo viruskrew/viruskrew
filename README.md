@@ -1,8 +1,18 @@
-## 🗝️ Room 0
+<h1 align="center">🗝️ Room 0</h1>
+<p align="center"><em>Projects I keep coming back to after midnight.</em></p>
 
-*Projects I keep coming back to after midnight.*
+### KAT-Mobile · Android
 
-- [KAT](https://github.com/KaraZajac/KAT) · Kara’s desktop toolkit for radio signal analysis.
-- [KAT-Mobile](https://github.com/KaraZajac/KAT-Mobile) · I wrote the original Android app and contributed the signal library, waveform comparison and IQ analysis updates.
+I wrote the original Android app. In 1.38.0 I worked on a problem I ran into with a little LED remote: I could see a signal arrive, but I wanted to find it again later and compare it with the next press. That became a searchable signal library, side-by-side waveforms and saved IQ analyses.
 
-*I left the key inside. Someone locked the door behind me.*
+[Explore KAT-Mobile](https://github.com/KaraZajac/KAT-Mobile) · [See what I contributed](https://github.com/KaraZajac/KAT-Mobile/pull/3)
+
+### KAT · Desktop
+
+Kara’s radio signal analysis toolkit. This is the project I adapted for Android.
+
+[Explore Kara’s KAT](https://github.com/KaraZajac/KAT)
+
+---
+
+<p align="center"><em>I left the key inside. Someone locked the door behind me.</em></p>
