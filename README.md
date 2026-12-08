@@ -1,13 +1,21 @@
 <h1 align="center">🗝️ Room 0</h1>
 <p align="center"><em>Projects I keep coming back to after midnight.</em></p>
 
-### KAT-Mobile · Android
+## AirScanner · Android + XIAO ESP32-C3
+
+I built AirScanner to see how Bluetooth Low Energy signals change as I move a handheld antenna. A Seeed Studio XIAO ESP32-C3 scans nearby BLE advertisements and sends the readings to Android over USB OTG. Pick a device to follow its live RSSI on a meter or a scrolling trace.
+
+[Download the APK](https://github.com/viruskrew/AirScanner/releases/latest) · [Read the setup guide and browse the source](https://github.com/viruskrew/AirScanner#readme)
+
+<a href="https://github.com/viruskrew/AirScanner"><img src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/docs/images/airscanner-hero.jpg" width="720" alt="AirScanner handheld setup with an Android phone and an external XIAO ESP32-C3 scanner"></a>
+
+## KAT-Mobile · Android
 
 I wrote the original Android app. In 1.38.0 I worked on a problem I ran into with a little LED remote: I could see a signal arrive, but I wanted to find it again later and compare it with the next press. That became a searchable signal library, side-by-side waveforms and saved IQ analyses.
 
 [Explore KAT-Mobile](https://github.com/KaraZajac/KAT-Mobile) · [See what I contributed](https://github.com/KaraZajac/KAT-Mobile/pull/3)
 
-### KAT · Desktop
+## KAT · Desktop
 
 Kara’s radio signal analysis toolkit. This is the project I adapted for Android.
 
