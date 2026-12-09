@@ -15,6 +15,12 @@ I wrote the original Android app. In 1.38.0 I worked on a problem I ran into wit
 
 [Explore KAT-Mobile](https://github.com/KaraZajac/KAT-Mobile) · [See what I contributed](https://github.com/KaraZajac/KAT-Mobile/pull/3)
 
+## KAT Pocket Remote · Flipper Zero
+
+I created KAT Pocket Remote so I could use my Flipper as a radio receiver and watch signals arrive on my Android phone over Bluetooth. The Flipper app lives alongside KAT-Mobile. You can browse the source or download the build for your firmware.
+
+[Source and Flipper builds](https://github.com/KaraZajac/KAT-Mobile/tree/main/companion)
+
 ## KAT · Desktop
 
 Kara’s radio signal analysis toolkit. This is the project I adapted for Android.
