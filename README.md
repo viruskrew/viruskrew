@@ -29,6 +29,8 @@ Kara’s radio signal analysis toolkit. This is the project I adapted for Androi
 
 ## Contact
 
+[![Open Discord profile](https://img.shields.io/badge/Discord-Open%20profile-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1440123741920166020)
+
 Add me on Discord: `acid__cookie`.
 
 ---
