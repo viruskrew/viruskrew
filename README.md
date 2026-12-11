@@ -27,6 +27,10 @@ Kara’s radio signal analysis toolkit. This is the project I adapted for Androi
 
 [Explore Kara’s KAT](https://github.com/KaraZajac/KAT)
 
+## Contact
+
+Add me on Discord: `acid__cookie`.
+
 ---
 
 <p align="center"><em>I left the key inside. Someone locked the door behind me.</em></p>
