@@ -5,14 +5,9 @@
 <table>
 <tr>
 <td align="center">
-<a href="https://github.com/KaraZajac/KAT-Mobile"><img src="kat-mobile.svg" width="100%" alt="KAT-Mobile · Where it all started"></a>
-<h3><img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/kat-mobile.svg" width="26" alt=""> <a href="https://github.com/KaraZajac/KAT-Mobile">KAT-Mobile</a></h3>
-<p><kbd>Android</kbd> <kbd>HackRF One</kbd> <kbd>Flipper Zero</kbd></p>
-<p>I developed the original Android version of <a href="https://github.com/KaraZajac/KAT">Kara’s KAT</a> for portable RF signal analysis.</p>
-<p>KAT-Mobile lets you capture signals, organize recordings in a searchable library and compare waveforms side by side. Saved I/Q analyses make it easy to revisit a session in the field.</p>
-<p>For Flipper Zero, I built <strong>KAT Pocket Remote</strong> to stream receiver data to Android over Bluetooth.</p>
-<p><a href="https://github.com/KaraZajac/KAT-Mobile/releases"><strong>Download APK</strong></a> · <a href="https://github.com/KaraZajac/KAT-Mobile/pull/3">My contribution</a> · <a href="https://github.com/KaraZajac/KAT-Mobile/tree/main/companion">Flipper builds</a></p>
-<p><em>Special thanks to <a href="https://github.com/KaraZajac">@KaraZajac</a>, creator of the original KAT toolkit.</em></p>
+<p><a href="https://github.com/KaraZajac/KAT-Mobile"><img src="kat-mobile.svg" width="34" height="34" align="absmiddle" alt=""> <strong>KAT Mobile</strong></a> · Official Android app</p>
+<p>I adapted <a href="https://github.com/KaraZajac">@KaraZajac</a>’s <a href="https://github.com/KaraZajac/KAT">Keyfob Analysis Toolkit</a> for Android. KAT Mobile identifies signals from key fobs, gate remotes and sensors using a HackRF, RTL-SDR or Flipper Zero.</p>
+<p><a href="https://github.com/KaraZajac/KAT-Mobile/releases"><strong>Download APK</strong></a> · <a href="https://github.com/KaraZajac/KAT-Mobile/pull/3">My contribution</a> · <a href="https://github.com/KaraZajac/KAT-Mobile/tree/main/companion">KAT Pocket Remote</a></p>
 </td>
 </tr>
 </table>
