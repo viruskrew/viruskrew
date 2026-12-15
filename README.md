@@ -7,7 +7,7 @@
 <td width="33%" valign="top" align="center">
 <a href="https://github.com/KaraZajac/KAT-Mobile"><img width="100%" src="kat-cover.svg" alt="KAT Mobile waveform logo"></a>
 <h3><img src="kat-mobile.svg" width="26" alt=""> <a href="https://github.com/KaraZajac/KAT-Mobile">KAT Mobile</a></h3>
-<p><kbd>Android</kbd> <kbd>Sub-GHz</kbd></p>
+<p><kbd>HackRF One</kbd> <kbd>Flipper Zero</kbd></p>
 <p>I brought <a href="https://github.com/KaraZajac/KAT">Kara’s KAT</a> to Android. Identify key fob and sensor signals, search saved captures and compare waveforms.</p>
 <p><a href="https://github.com/KaraZajac/KAT-Mobile/releases"><strong>Download APK</strong></a><br><a href="https://github.com/KaraZajac/KAT-Mobile/tree/main/companion">KAT Pocket Remote</a></p>
 </td>
@@ -27,6 +27,8 @@
 </td>
 </tr>
 </table>
+
+<p align="center"><em>A big hello to <a href="https://github.com/KaraZajac">@KaraZajac</a> 👋</em></p>
 
 <h3 align="center">Contact</h3>
 <p align="center">
