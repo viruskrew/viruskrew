@@ -4,30 +4,33 @@
 
 <table>
 <tr>
-<td colspan="2" align="center">
+<td align="center">
 <a href="https://github.com/KaraZajac/KAT-Mobile"><img src="kat-mobile.svg" width="100%" alt="KAT-Mobile · Where it all started"></a>
 <h3><img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/kat-mobile.svg" width="26" alt=""> <a href="https://github.com/KaraZajac/KAT-Mobile">KAT-Mobile</a></h3>
 <p><kbd>Android</kbd> <kbd>HackRF One</kbd> <kbd>Flipper Zero</kbd></p>
-<p>This all started with <a href="https://github.com/KaraZajac/KAT">Kara’s desktop toolkit</a>. I wrote the original Android app so I could take KAT away from the desk.</p>
-<p>A little LED remote gave me my next question. Could I compare today’s button press with one I recorded a week ago? In 1.38.0 I added a searchable signal library, side-by-side waveforms and saved I/Q analyses.</p>
-<p>I also built <strong>KAT Pocket Remote</strong> to stream readings from a Flipper Zero to Android over Bluetooth.</p>
+<p>I developed the original Android version of <a href="https://github.com/KaraZajac/KAT">Kara’s KAT</a> for portable RF signal analysis.</p>
+<p>KAT-Mobile lets you capture signals, organize recordings in a searchable library and compare waveforms side by side. Saved I/Q analyses make it easy to revisit a session in the field.</p>
+<p>For Flipper Zero, I built <strong>KAT Pocket Remote</strong> to stream receiver data to Android over Bluetooth.</p>
 <p><a href="https://github.com/KaraZajac/KAT-Mobile/releases"><strong>Download APK</strong></a> · <a href="https://github.com/KaraZajac/KAT-Mobile/pull/3">My contribution</a> · <a href="https://github.com/KaraZajac/KAT-Mobile/tree/main/companion">Flipper builds</a></p>
-<p><em>A big hello to <a href="https://github.com/KaraZajac">@KaraZajac</a> 👋</em></p>
+<p><em>Special thanks to <a href="https://github.com/KaraZajac">@KaraZajac</a>, creator of the original KAT toolkit.</em></p>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/viruskrew/CellScope"><img width="100%" src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope.png" alt="CellScope RF analyzer"></a>
 <h3><img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope-icon.svg" width="26" alt=""> <a href="https://github.com/viruskrew/CellScope">CellScope</a></h3>
 <p><kbd>HackRF One</kbd> <kbd>USB OTG</kbd></p>
-<p>Mark the signal at the door, follow two frequencies as you walk and compare readings across the room.</p>
+<p>Scan selected RF bands, track two frequencies in Dual and compare signal levels across locations.</p>
 <p><a href="https://github.com/viruskrew/CellScope/releases/latest"><strong>Download APK</strong></a> · <a href="https://github.com/viruskrew/CellScope#auto-gain">Auto gain</a> · <a href="https://github.com/viruskrew/CellScope#gallery">Gallery</a></p>
 </td>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/viruskrew/AirScanner"><img width="100%" src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/docs/images/airscanner-hero.jpg" alt="AirScanner Bluetooth scanner"></a>
 <h3><img src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/android/res/mipmap-xxxhdpi/ic_airscanner.png" width="26" alt=""> <a href="https://github.com/viruskrew/AirScanner">AirScanner</a></h3>
 <p><kbd>XIAO ESP32-C3</kbd> <kbd>BLE</kbd></p>
-<p>Pick a Bluetooth LE device and follow its signal on a live meter as you move the external antenna.</p>
+<p>Scan Bluetooth LE advertisements and track signal strength with a live RSSI meter and scrolling trace.</p>
 <p><a href="https://github.com/viruskrew/AirScanner/releases/latest"><strong>Download APK</strong></a> · <a href="https://github.com/viruskrew/AirScanner#build-the-handheld-probe">Build the probe</a></p>
 </td>
 </tr>
