@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200">
+<title>KAT Mobile · Android app icon</title>
+<defs>
+<radialGradient id="light"><stop stop-color="#136246"/><stop offset="1" stop-color="#051119"/></radialGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#49b587" stroke-opacity=".32"/></pattern>
+<linearGradient id="trace"><stop stop-color="#14a89b"/><stop offset=".45" stop-color="#75ffc9"/><stop offset="1" stop-color="#31b7a1"/></linearGradient>
+</defs>
+<rect width="600" height="200" fill="url(#light)"/>
+<rect width="600" height="200" fill="url(#grid)"/>
+<path d="M0 95v7M5 91v12M10 93v9M15 98v2M20 96v4M25 87v17M30 78v29M35 78v29M40 84v21M45 88v15M50 88v16M55 85v20M60 73v36M65 47v73M70 28v99M75 40v83M80 70v40M85 91v11M90 94v7M95 87v16M100 81v25M105 80v27M110 83v23M115 85v20M120 87v16M125 93v9M130 98v2M135 97v3M140 92v10M145 91v12M150 96v5M155 98v1M160 95v6M165 88v15M170 84v21M175 82v24M180 81v25M185 82v25M190 86v18M195 94v8M200 98v1M205 96v4M210 91v11M215 92v10M220 97v3M225 98v1M230 94v8M235 89v14M240 87v17M245 85v20M250 80v27M255 79v29M260 85v20M265 94v7M270 98v1M275 95v6M280 91v12M285 93v9M290 98v2M295 98v2M300 92v9M305 90v13M310 90v12M315 87v17M320 79v28M325 76v32M330 84v21M335 95v6M340 98v2M345 93v8M350 91v12M355 94v7M360 98v1M365 96v4M370 91v11M375 91v12M380 93v9M385 89v14M390 78v29M395 74v35M400 83v23M405 94v7M410 97v4M415 92v10M420 91v12M425 95v5M430 98v1M435 95v5M440 91v12M445 92v10M450 95v6M455 90v12M460 79v29M465 74v36M470 82v24M475 93v8M480 95v6M485 91v11M490 91v12M495 94v7M500 91v11M505 78v29M510 63v51M515 55v62M520 54v64M525 53v65M530 52v66M535 58v57M540 74v35M545 89v14M550 92v10M555 90v12M560 93v9M565 98v2M570 98v2M575 93v9M580 91v12M585 95v6M590 98v2M595 92v10" stroke="url(#trace)" stroke-width="3"/>
+<g fill="none" stroke="#55EFA0" opacity=".36"><circle cx="300" cy="100" r="96"/><circle cx="300" cy="100" r="115" stroke-dasharray="3 8"/></g>
+<rect x="226" y="26" width="148" height="148" rx="27" fill="#080D0B" stroke="#55EFA0" stroke-width="2"/>
+<g transform="translate(228 28) scale(3)">
+<path fill="none" stroke="#55EFA0" stroke-width="3" d="M5,30L12,30 17,13 24,37 30,20 35,30 43,30"/>
+</g>
+</svg>

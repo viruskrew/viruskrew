@@ -4,29 +4,26 @@
 
 <table>
 <tr>
-<td align="center">
-<p><a href="https://github.com/KaraZajac/KAT-Mobile"><img src="kat-mobile.svg" width="34" height="34" align="absmiddle" alt=""> <strong>KAT Mobile</strong></a> · Official Android app</p>
-<p>I adapted <a href="https://github.com/KaraZajac">@KaraZajac</a>’s <a href="https://github.com/KaraZajac/KAT">Keyfob Analysis Toolkit</a> for Android. KAT Mobile identifies signals from key fobs, gate remotes and sensors using a HackRF, RTL-SDR or Flipper Zero.</p>
-<p><a href="https://github.com/KaraZajac/KAT-Mobile/releases"><strong>Download APK</strong></a> · <a href="https://github.com/KaraZajac/KAT-Mobile/pull/3">My contribution</a> · <a href="https://github.com/KaraZajac/KAT-Mobile/tree/main/companion">KAT Pocket Remote</a></p>
+<td width="33%" valign="top" align="center">
+<a href="https://github.com/KaraZajac/KAT-Mobile"><img width="100%" src="kat-cover.svg" alt="KAT Mobile waveform logo"></a>
+<h3><img src="kat-mobile.svg" width="26" alt=""> <a href="https://github.com/KaraZajac/KAT-Mobile">KAT Mobile</a></h3>
+<p><kbd>Android</kbd> <kbd>Sub-GHz</kbd></p>
+<p>I brought <a href="https://github.com/KaraZajac/KAT">Kara’s KAT</a> to Android. Identify key fob and sensor signals, search saved captures and compare waveforms side by side.</p>
+<p><a href="https://github.com/KaraZajac/KAT-Mobile/releases"><strong>Download APK</strong></a><br><a href="https://github.com/KaraZajac/KAT-Mobile/tree/main/companion">KAT Pocket Remote</a></p>
 </td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 <a href="https://github.com/viruskrew/CellScope"><img width="100%" src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope.png" alt="CellScope RF analyzer"></a>
 <h3><img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope-icon.svg" width="26" alt=""> <a href="https://github.com/viruskrew/CellScope">CellScope</a></h3>
 <p><kbd>HackRF One</kbd> <kbd>USB OTG</kbd></p>
-<p>Scan selected RF bands, track two frequencies in Dual and compare signal levels across locations.</p>
-<p><a href="https://github.com/viruskrew/CellScope/releases/latest"><strong>Download APK</strong></a> · <a href="https://github.com/viruskrew/CellScope#auto-gain">Auto gain</a> · <a href="https://github.com/viruskrew/CellScope#gallery">Gallery</a></p>
+<p>Scan RF bands, track two frequencies in Dual and compare signal levels as you move. Auto gain helps prevent clipping.</p>
+<p><a href="https://github.com/viruskrew/CellScope/releases/latest"><strong>Download APK</strong></a><br><a href="https://github.com/viruskrew/CellScope#auto-gain">Auto gain</a> · <a href="https://github.com/viruskrew/CellScope#gallery">Gallery</a></p>
 </td>
-<td width="50%" valign="top" align="center">
+<td width="33%" valign="top" align="center">
 <a href="https://github.com/viruskrew/AirScanner"><img width="100%" src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/docs/images/airscanner-hero.jpg" alt="AirScanner Bluetooth scanner"></a>
 <h3><img src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/android/res/mipmap-xxxhdpi/ic_airscanner.png" width="26" alt=""> <a href="https://github.com/viruskrew/AirScanner">AirScanner</a></h3>
 <p><kbd>XIAO ESP32-C3</kbd> <kbd>BLE</kbd></p>
-<p>Scan Bluetooth LE advertisements and track signal strength with a live RSSI meter and scrolling trace.</p>
-<p><a href="https://github.com/viruskrew/AirScanner/releases/latest"><strong>Download APK</strong></a> · <a href="https://github.com/viruskrew/AirScanner#build-the-handheld-probe">Build the probe</a></p>
+<p>Find nearby Bluetooth LE devices. Follow one device on a live RSSI meter and watch how the signal changes as you move.</p>
+<p><a href="https://github.com/viruskrew/AirScanner/releases/latest"><strong>Download APK</strong></a><br><a href="https://github.com/viruskrew/AirScanner#build-the-handheld-probe">Build the probe</a></p>
 </td>
 </tr>
 </table>
