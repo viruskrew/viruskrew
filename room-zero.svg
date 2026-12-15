@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 252" width="1080" height="252">
+<title>AcidCooKie · Room 0</title>
+<desc>A mint-green radio spectrum rises beneath a ghost in a dark receiver display.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#070d16"/><stop offset="1" stop-color="#08222c"/></linearGradient>
+  <linearGradient id="rf"><stop stop-color="#30cbdf" stop-opacity="0"/><stop offset=".38" stop-color="#40c7dc"/><stop offset=".5" stop-color="#abffdf"/><stop offset=".7" stop-color="#45edc5"/><stop offset="1" stop-color="#4ed7c7" stop-opacity=".15"/></linearGradient>
+  <pattern id="gr" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#3d928e" opacity=".23" fill="none"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#0f8279" stop-opacity=".55"/><stop offset="1" stop-color="#0f8279" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="252" rx="18" fill="url(#bg)"/>
+<rect width="1080" height="252" rx="18" fill="url(#gr)"/>
+<ellipse cx="790" cy="123" rx="282" ry="187" fill="url(#glow)"/>
+<g fill="none" stroke="#62edd4" stroke-opacity=".18"><circle cx="790" cy="123" r="104"/><circle cx="790" cy="123" r="142"/><circle cx="790" cy="123" r="180" stroke-dasharray="2 10" stroke-width="6"/></g>
+<path d="M528 215v-4.0M531.5 215v-8.3M535 215v-13.8M538.5 215v-11.0M542 215v-4.7M545.5 215v-5.8M549 215v-12.4M552.5 215v-13.1M556 215v-6.7M559.5 215v-4.3M563 215v-10.0M566.5 215v-14.0M570 215v-9.4M573.5 215v-4.1M577 215v-7.3M580.5 215v-13.4M584 215v-11.9M587.5 215v-5.4M591 215v-5.1M594.5 215v-11.6M598 215v-13.6M601.5 215v-7.7M605 215v-4.0M608.5 215v-8.9M612 215v-13.9M615.5 215v-10.4M619 215v-4.4M622.5 215v-6.3M626 215v-12.8M629.5 215v-12.7M633 215v-6.2M636.5 215v-4.5M640 215v-10.6M643.5 215v-14.0M647 215v-8.9M650.5 215v-4.4M654 215v-8.6M657.5 215v-15.2M661 215v-14.3M664.5 215v-10.1M668 215v-13.9M671.5 215v-25.0M675 215v-32.0M678.5 215v-32.3M682 215v-36.0M685.5 215v-47.2M689 215v-55.6M692.5 215v-52.8M696 215v-45.8M699.5 215v-44.5M703 215v-45.1M706.5 215v-37.5M710 215v-24.4M713.5 215v-17.8M717 215v-19.6M720.5 215v-18.9M724 215v-11.0M727.5 215v-5.5M731 215v-9.3M734.5 215v-14.2M738 215v-11.0M741.5 215v-4.7M745 215v-6.1M748.5 215v-12.8M752 215v-13.6M755.5 215v-8.1M759 215v-7.8M762.5 215v-17.3M766 215v-27.8M769.5 215v-33.4M773 215v-43.2M776.5 215v-65.3M780 215v-91.9M783.5 215v-109.3M787 215v-116.3M790.5 215v-121.2M794 215v-122.8M797.5 215v-111.0M801 215v-86.0M804.5 215v-61.9M808 215v-48.2M811.5 215v-38.2M815 215v-24.0M818.5 215v-11.6M822 215v-9.9M825.5 215v-14.4M829 215v-13.2M832.5 215v-6.3M836 215v-4.7M839.5 215v-10.8M843 215v-13.9M846.5 215v-8.6M850 215v-4.0M853.5 215v-8.1M857 215v-13.7M860.5 215v-11.2M864 215v-4.9M867.5 215v-5.9M871 215v-13.3M874.5 215v-16.8M878 215v-16.8M881.5 215v-25.5M885 215v-46.9M888.5 215v-65.9M892 215v-67.6M895.5 215v-56.1M899 215v-44.2M902.5 215v-34.6M906 215v-21.9M909.5 215v-9.2M913 215v-6.0M916.5 215v-11.6M920 215v-13.8M923.5 215v-8.0M927 215v-4.0M930.5 215v-8.7M934 215v-13.9M937.5 215v-10.7M941 215v-4.6M944.5 215v-6.1M948 215v-12.7M951.5 215v-12.9M955 215v-6.4M958.5 215v-4.4M962 215v-10.3M965.5 215v-14.0M969 215v-9.0M972.5 215v-4.0M976 215v-7.6M979.5 215v-13.6M983 215v-11.6M986.5 215v-5.1M990 215v-5.3M993.5 215v-11.8M997 215v-13.5M1000.5 215v-7.4M1004 215v-4.1M1007.5 215v-9.3M1011 215v-14.0M1014.5 215v-10.1M1018 215v-4.3M1021.5 215v-6.6M1025 215v-13.0M1028.5 215v-12.5M1032 215v-5.9M1035.5 215v-4.7M1039 215v-10.9M1042.5 215v-13.8M1046 215v-8.4M1049.5 215v-4.0M1053 215v-8.2" stroke="url(#rf)" fill="none" stroke-width="2.3"/>
+<path d="M728 166V109a62 62 0 0 1 124 0v57l-21-15-21 15-20-15-21 15-20-15Z" fill="#08252b" stroke="#72ffdb" stroke-width="6" stroke-linejoin="round"/>
+<g fill="#9fffe5"><ellipse cx="770" cy="104" rx="7" ry="13"/><ellipse cx="810" cy="104" rx="7" ry="13"/></g>
+<path d="M47 52H83M47 58H70" stroke="#57efc6" stroke-width="4"/>
+<text x="100" y="63" font-family="monospace" font-size="24" letter-spacing="6" fill="#7bf7d5">ROOM 0</text>
+<text x="43" y="152" fill="#f4fafb" font-family="Verdana,DejaVu Sans,sans-serif" font-weight="bold" font-size="76" letter-spacing="-3">AcidCooKie</text>
+<text x="49" y="207" fill="#a6ccdb" font-family="monospace" font-size="23" letter-spacing="2">ANDROID  /  SDR  /  BLUETOOTH</text>
+</svg>

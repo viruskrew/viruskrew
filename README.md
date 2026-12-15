@@ -1,47 +1,37 @@
-<h1 align="center">🗝️ Room 0</h1>
-<p align="center"><strong>AcidCooKie</strong> · Android, radio and the things I build after midnight.</p>
-<p align="center">
-  <a href="https://github.com/viruskrew/CellScope">CellScope</a>　·　
-  <a href="https://github.com/viruskrew/AirScanner">AirScanner</a>　·　
-  <a href="https://github.com/KaraZajac/KAT-Mobile">KAT-Mobile</a>　·　
-  <a href="https://github.com/KaraZajac/KAT-Mobile/tree/main/companion">Pocket Remote</a>
-</p>
+<p align="center"><img src="room-zero.svg" width="100%" alt="AcidCooKie · Room 0 · Android, SDR and Bluetooth"></p>
 
-I build tools that let me take a radio receiver away from my desk. Most of them started with a question I wanted to answer with a phone in one hand and an antenna in the other.
+<p align="center"><em>Every night at 00:00, the receiver picks up a room that isn’t on the floor plan.</em></p>
 
-## <img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope-icon.svg" width="36" alt=""> CellScope　·　Android + HackRF One
+I build Android tools for exploring radio signals with hardware you can carry in one hand. Most of my projects start with something I hear, see or lose somewhere around the house.
 
-<a href="https://github.com/viruskrew/CellScope"><img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope.png" width="100%" alt="CellScope portable RF analyzer for Android and HackRF One"></a>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/viruskrew/CellScope"><img width="100%" src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope.png" alt="CellScope RF analyzer"></a>
+<h3><img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope-icon.svg" width="26" alt=""> <a href="https://github.com/viruskrew/CellScope">CellScope</a></h3>
+<kbd>HackRF One</kbd> <kbd>USB OTG</kbd>
+<p>Scan a room for RF activity. Mark a reference at the door, follow two frequencies in Dual and compare what changed as you walked.</p>
+<a href="https://github.com/viruskrew/CellScope/releases/latest"><strong>Download APK</strong></a> · <a href="https://github.com/viruskrew/CellScope#auto-gain">Auto gain</a> · <a href="https://github.com/viruskrew/CellScope#gallery">Gallery</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/viruskrew/AirScanner"><img width="100%" src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/docs/images/airscanner-hero.jpg" alt="AirScanner Bluetooth scanner"></a>
+<h3><img src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/android/res/mipmap-xxxhdpi/ic_airscanner.png" width="26" alt=""> <a href="https://github.com/viruskrew/AirScanner">AirScanner</a></h3>
+<kbd>XIAO ESP32-C3</kbd> <kbd>BLE</kbd>
+<p>Pick a nearby Bluetooth LE device. Move the external antenna and follow its signal strength on a live meter or a scrolling trace.</p>
+<a href="https://github.com/viruskrew/AirScanner/releases/latest"><strong>Download APK</strong></a> · <a href="https://github.com/viruskrew/AirScanner#build-the-handheld-probe">Build the probe</a>
+</td>
+</tr>
+</table>
 
-**Where in the room does the signal get stronger?** I mark a reading at the door, walk a few steps and watch the level change. CellScope measures radio energy, so a peak is a clue about where to look. It can’t tell me which device made it.
+## <img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/kat-mobile.svg" width="30" alt=""> KAT-Mobile
 
-- **Hunt** scans the bands I choose. **Dual** alternates between two frequencies so I can follow both on one screen.
-- **Auto gain** steps down when the receiver clips and eases back up after sustained weak readings.
-- **Capture** saves a snapshot and the receiver settings so I can repeat the measurement and compare results.
+What happens to a signal after it disappears from the screen? A little LED remote got me curious. I wanted to compare one button press with the next, even days later.
 
-[Download the Android APK](https://github.com/viruskrew/CellScope/releases/latest) · [See live screenshots](https://github.com/viruskrew/CellScope#gallery) · [Read the field guide](https://github.com/viruskrew/CellScope#field-guide)
+I wrote the original Android app based on [Kara’s desktop toolkit](https://github.com/KaraZajac/KAT). In 1.38.0 I added a searchable signal library, side-by-side waveforms and saved I/Q analyses. I also built **KAT Pocket Remote** to use a Flipper Zero as a receiver over Bluetooth.
 
-## <img src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/android/res/mipmap-xxxhdpi/ic_airscanner.png" width="36" alt=""> AirScanner　·　Android + XIAO ESP32-C3
+[**KAT-Mobile**](https://github.com/KaraZajac/KAT-Mobile) · [My contribution](https://github.com/KaraZajac/KAT-Mobile/pull/3) · [Flipper builds](https://github.com/KaraZajac/KAT-Mobile/tree/main/companion)
 
-<a href="https://github.com/viruskrew/AirScanner"><img src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/docs/images/airscanner-hero.jpg" width="100%" alt="AirScanner handheld setup with an Android phone and an external XIAO ESP32-C3 scanner"></a>
-
-**What if I already know which Bluetooth device I’m looking for?** AirScanner lets me select a nearby BLE advertiser and follow its signal strength on a meter or a scrolling trace. A XIAO ESP32-C3 sends readings over USB OTG, so I can move the antenna independently of the phone.
-
-[Download the Android APK](https://github.com/viruskrew/AirScanner/releases/latest) · [Build the probe](https://github.com/viruskrew/AirScanner#build-the-handheld-probe) · [Browse the source](https://github.com/viruskrew/AirScanner)
-
-## <img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/kat-mobile.svg" width="36" alt=""> KAT-Mobile　·　Android
-
-A little LED remote got me thinking about what happens after a signal disappears from the screen. Could I find the first press again and compare it with the next one? I wrote the original Android app, and in 1.38.0 I added a searchable signal library, side-by-side waveforms and saved I/Q analyses.
-
-[Explore KAT-Mobile](https://github.com/KaraZajac/KAT-Mobile) · [See my contribution](https://github.com/KaraZajac/KAT-Mobile/pull/3)
-
-### KAT Pocket Remote　·　Flipper Zero
-
-I built [Pocket Remote](https://github.com/KaraZajac/KAT-Mobile/tree/main/companion) to use my Flipper as the receiver and watch signals arrive on Android over Bluetooth. The companion folder contains the source and builds for supported firmware.
-
-### KAT　·　Desktop
-
-It started with [Kara’s desktop toolkit](https://github.com/KaraZajac/KAT), which I adapted for Android. A big hello to [@KaraZajac](https://github.com/KaraZajac) 👋
+A big hello to [@KaraZajac](https://github.com/KaraZajac) 👋
 
 
 ## Contact
