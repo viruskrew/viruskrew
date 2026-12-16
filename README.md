@@ -2,31 +2,29 @@
 
 <p align="center"><em>Every night at 00:00, the receiver picks up a room that isn’t on the floor plan.</em></p>
 
-<table>
-<tr>
-<td width="33%" valign="top" align="center">
-<a href="https://github.com/KaraZajac/KAT-Mobile"><img width="100%" src="kat-cover.svg" alt="KAT Mobile waveform logo"></a>
-<h3><img src="kat-mobile.svg" width="26" alt=""> <a href="https://github.com/KaraZajac/KAT-Mobile">KAT Mobile</a></h3>
-<p><kbd>HackRF One</kbd> <kbd>Flipper Zero</kbd></p>
-<p>I brought <a href="https://github.com/KaraZajac/KAT">Kara’s KAT</a> to Android. Identify key fob and sensor signals, search saved captures and compare waveforms.</p>
-<p><a href="https://github.com/KaraZajac/KAT-Mobile/releases"><strong>Download APK</strong></a><br><a href="https://github.com/KaraZajac/KAT-Mobile/tree/main/companion">KAT Pocket Remote</a></p>
-</td>
-<td width="33%" valign="top" align="center">
-<a href="https://github.com/viruskrew/CellScope"><img width="100%" src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope.png" alt="CellScope RF analyzer"></a>
-<h3><img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope-icon.svg" width="26" alt=""> <a href="https://github.com/viruskrew/CellScope">CellScope</a></h3>
-<p><kbd>HackRF One</kbd> <kbd>USB OTG</kbd></p>
-<p>Scan RF bands, track two frequencies in Dual and compare signal levels as you move. Auto gain helps prevent clipping.</p>
-<p><a href="https://github.com/viruskrew/CellScope/releases/latest"><strong>Download APK</strong></a><br><a href="https://github.com/viruskrew/CellScope#auto-gain">Auto gain</a> · <a href="https://github.com/viruskrew/CellScope#gallery">Gallery</a></p>
-</td>
-<td width="33%" valign="top" align="center">
-<a href="https://github.com/viruskrew/AirScanner"><img width="100%" src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/docs/images/airscanner-hero.jpg" alt="AirScanner Bluetooth scanner"></a>
-<h3><img src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/android/res/mipmap-xxxhdpi/ic_airscanner.png" width="26" alt=""> <a href="https://github.com/viruskrew/AirScanner">AirScanner</a></h3>
-<p><kbd>XIAO ESP32-C3</kbd> <kbd>BLE</kbd></p>
-<p>Find nearby Bluetooth LE devices. Follow one device on a live RSSI meter and watch how the signal changes as you move.</p>
-<p><a href="https://github.com/viruskrew/AirScanner/releases/latest"><strong>Download APK</strong></a><br><a href="https://github.com/viruskrew/AirScanner#build-the-handheld-probe">Build the probe</a></p>
-</td>
-</tr>
-</table>
+<p align="center"><a href="https://github.com/KaraZajac/KAT-Mobile"><img width="420" src="kat-cover.svg" alt="KAT Mobile waveform logo"></a></p>
+<h3 align="center"><img src="kat-mobile.svg" width="26" alt=""> <a href="https://github.com/KaraZajac/KAT-Mobile">KAT Mobile</a></h3>
+<p align="center"><kbd>HackRF One</kbd> <kbd>Flipper Zero</kbd></p>
+<p align="center">I brought <a href="https://github.com/KaraZajac/KAT">Kara’s KAT</a> to Android. Identify signals from key fobs and sensors, search recordings and compare waveforms.</p>
+<p align="center"><a href="https://github.com/KaraZajac/KAT-Mobile/releases"><strong>Download APK</strong></a> &nbsp;·&nbsp; <a href="https://github.com/KaraZajac/KAT-Mobile/tree/main/companion">KAT Pocket Remote</a></p>
+
+<hr>
+
+<p align="center"><a href="https://github.com/viruskrew/CellScope"><img width="420" src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope.png" alt="CellScope RF analyzer"></a></p>
+<h3 align="center"><img src="https://raw.githubusercontent.com/viruskrew/CellScope/main/docs/images/cellscope-icon.svg" width="26" alt=""> <a href="https://github.com/viruskrew/CellScope">CellScope</a></h3>
+<p align="center"><kbd>HackRF One</kbd> <kbd>USB OTG</kbd></p>
+<p align="center">Scan RF bands and track two frequencies as you move. Auto gain helps prevent clipping.</p>
+<p align="center"><a href="https://github.com/viruskrew/CellScope/releases/latest"><strong>Download APK</strong></a> &nbsp;·&nbsp; <a href="https://github.com/viruskrew/CellScope#auto-gain">Auto gain</a> · <a href="https://github.com/viruskrew/CellScope#gallery">Gallery</a></p>
+
+<hr>
+
+<p align="center"><a href="https://github.com/viruskrew/AirScanner"><img width="420" src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/docs/images/airscanner-hero.jpg" alt="AirScanner Bluetooth scanner"></a></p>
+<h3 align="center"><img src="https://raw.githubusercontent.com/viruskrew/AirScanner/main/android/res/mipmap-xxxhdpi/ic_airscanner.png" width="26" alt=""> <a href="https://github.com/viruskrew/AirScanner">AirScanner</a></h3>
+<p align="center"><kbd>XIAO ESP32-C3</kbd> <kbd>BLE</kbd></p>
+<p align="center">Find nearby Bluetooth LE devices and follow one on a live signal meter as you move.</p>
+<p align="center"><a href="https://github.com/viruskrew/AirScanner/releases/latest"><strong>Download APK</strong></a> &nbsp;·&nbsp; <a href="https://github.com/viruskrew/AirScanner#build-the-handheld-probe">Build the probe</a></p>
+
+<hr>
 
 <p align="center"><em>A big hello to <a href="https://github.com/KaraZajac">@KaraZajac</a> 👋</em></p>
 
